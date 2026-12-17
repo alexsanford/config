@@ -23,3 +23,6 @@ export CLAUDE_DEV=$HOME/code/wmf/gitlab/product-safety-and-integrity/wmf-claude-
 
 # Default VM
 export WMF_CLAUDE_VM=wmf-claude-cvp
+
+# HQ
+export NONO_ALLOW=$HOME/Documents/Obsidian/WMF/AI
