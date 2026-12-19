@@ -108,3 +108,7 @@ alias fprime-activate-project='. fprime-venv/bin/activate && eval "$(register-py
 
 # NPM warning
 alias npm='echo WARNING: Check ~/.npmrc to check for \`ignore-scripts\` ; \npm'
+
+# nono warnings
+alias hermes='echo "Run something like \`nono run --profile hermes /path/to/hermes\`"'
+alias opencode='echo "Run something like \`nono run --allow-cwd --profile opencode /path/to/opencode\`"'
